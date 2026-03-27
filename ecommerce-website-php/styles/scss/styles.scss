@@ -1,0 +1,98 @@
+:root {
+  --bs-link-color: #222222;
+  --bs-link-color-rgb: rgb(34, 34, 34);
+  --bs-link-hover-color: #000000;
+  --bs-link-hover-color-rgb: rgb(0, 0, 0);
+  --bs-btn-bg: #222222;
+} 
+
+.btn-custom {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #222222;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #000000;
+  --bs-btn-hover-border-color: #000000;
+}
+
+.navbar-nav {
+  color: #f00;
+  gap: 1em;
+}
+
+#content {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.page-header__topline {
+
+  .container {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  * {
+    color: #fff !important;
+    float: unset !important;
+  }
+
+  .currency {
+
+  }
+
+  .login {
+    margin: 0;
+    flex-grow: 1;
+    display: flex;
+    justify-content: flex-end;
+  }
+}
+
+.form-customer-container {
+
+  .card-header {
+    background-color: transparent;
+    padding-top: 1.3rem;
+
+    * {
+      // color: #fff;
+      font-size: 1.8rem;
+      text-transform: uppercase;
+    }
+  }
+
+  form {
+    .btn{
+      font-size: 1rem !important;
+      line-height: 2rem !important;
+    }
+  }
+
+  .address-title {
+    font-size: 1.3rem;
+    margin-bottom: 1.5em !important;
+  }
+
+  .delivery-address-container {
+    
+    // .spacer {
+    //   padding-top: 1.63em;
+    // }
+  }
+
+  .billing-address-container {
+    .form-check {
+      font-size: 0.8rem;
+    }
+
+    .field-wrap {
+      position: relative;
+
+      .cb-container {
+        position: absolute;
+        right: 0;
+        top: 2px;
+      }
+    }
+  }
+}

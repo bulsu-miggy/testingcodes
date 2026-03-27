@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+    "liveSassCompile.settings.excludeList": [
+      "**/node_modules/**",
+      ".vscode/**",
+      "**/css-dont-watch/**", // "css-dont-watch" is the name of the folder I want to exclude
+    ],
+		"liveSassCompile.settings.includeItems":[
+      "**/styles/**",
+    ],
+  }
+}
